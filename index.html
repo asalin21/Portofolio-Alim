@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portofolio Muhammad Mushaffa</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+  rel="stylesheet" 
+  integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+  crossorigin="anonymous">
+  <link rel="stylesheet" href="terimakash.html">
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #f0f4f7, #dfe7ec);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    img {
+      width: 160px;
+      height: 160px;
+      object-fit: cover;
+      border: 4px solid #0d6efd;
+    }
+
+    .card {
+      border: none;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border-radius: 15px;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .shiny-box {
+      position: relative;
+      background: linear-gradient(120deg, #f8f9fa 0%, #ffffff 40%, #dee2e6 80%);
+      border: 2px solid #0d6efd;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .shiny-box::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -75%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(120deg, rgba(255,255,255,0.3) 0%, rgba(255,255,255,0.7) 50%, rgba(255,255,255,0.3) 100%);
+      animation: shine 3s infinite linear;
+    }
+
+    @keyframes shine {
+      0% { left: -75%; }
+      100% { left: 125%; }
+    }
+
+    footer {
+      background-color: #fff;
+      border-top: 1px solid #dee2e6;
+    }
+    .btn-primary {
+  background-color: #0d6efd;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #0b5ed7;
+}
+  </style>
+</head>
+<body>
+
+  <div class="container text-center my-5">
+    <h1 class="fw-bold text-primary">Muhammad Mushaffa</h1>
+    <img src="Alimkece.jpg" alt="Foto Profil" class="rounded-circle shadow mt-3">
+    <strong class="mt-3 text-muted">Saya seorang pelajar yang gemar belajar teknologi, desain web, dan pengembangan diri.
+    </strong>
+  </div>
+
+  <div class="container mt-4">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card shiny-box p-4">
+          <h3 class="text-primary fw-bold">Tentang Saya</h3>
+          <p class="mt-3">Saya seorang pelajar yang suka mengeksplor hal baru, terutama dalam dunia teknologi, pemrograman, dan kreativitas digital. 
+          Saya juga senang mengembangkan ide menjadi sesuatu yang bermanfaat bagi orang lain.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card shadow-sm p-4">
+          <h3 class="text-success fw-bold">Hobi saya</h3>
+          <ul class="list-group list-group-flush mt-3">
+            <li class="list-group-item">Coding & membuat website</li>
+            <li class="list-group-item">Membaca buku yang menarik</li>
+            <li class="list-group-item">  Badminton</li>
+            <li class="list-group-item">Bermain Gme</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-12">
+        <div class="card shadow-sm p-4">
+          <h3 class="text-success fw-bold">Kontak</h3>
+          <p class="mt-3"><strong>Email:</strong> mushaffa@example.com</p>
+          <p>
+            <strong>Instagram:</strong>
+            <a href="https://instagram.com/alim_mushaffaa" target="_blank" class="text-primary text-decoration-none">
+              @muhammadmushaffa
+            </a>
+          </p>
+          <p><strong>Telepon:</strong> 0882-0081-09244</p>
+          <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-success shadow-sm">
+            💬 Hubungi  WhatsApp kuu yaa
+          </a>
+        </div>
+      </div>
+      
+  <div class="container mt-5">
+    <div class="card shadow-lg p-4">
+      <h2 class="text-center mb-4">Hubungi Saya</h2>
+      <form action="https://formspree.io/f/mldploon"" method="POST">
+  
+        <div class="mb-3">
+          <label for="name" class="form-label">Nama</label>
+          <input type="text" class="form-control" id="name" name="name" placeholder="Masukkan nama kamu" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email" name="email" placeholder="Masukkan email kamu" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="message" class="form-label">Pesan</label>
+          <textarea class="form-control" id="message" name="message" rows="4" placeholder="Tulis pesan kamu..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100">Kirim Pesan</button>
+      </form>
+    </div>
+  </div>
+  <form>
+  
+  <footer class="text-center py-4 mt-5 shadow-sm">
+    <p class="mb-0 text-muted">© 2025 Muhammad Mushaffa | Dibuat dengan Bootstrap 5.3.8</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+  integrity="sha384-ZjVPS5jMQwD/zF2B9xgFOa9jDg/6BVRhMoDLE4xQ8v8W6Dfn/2YoEYPexuPq/jrC" 
+  crossorigin="anonymous"></script>
+
+  <script>
+    const name = "Muhammad Mushaffa";
+    console.log(`Selamat datang di portofolio ${name}!`);
+  </script>
+</body>
+</html>
